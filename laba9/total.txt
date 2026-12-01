@@ -1,0 +1,2 @@
+Player = Teto Kasane 123 / Score = 0
+total of all scores 0
